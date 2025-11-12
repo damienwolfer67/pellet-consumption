@@ -1,0 +1,1 @@
+"""Tests pour Pellet Budget Tracker."""
